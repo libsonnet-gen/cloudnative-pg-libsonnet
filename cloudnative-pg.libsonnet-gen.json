@@ -1,0 +1,10 @@
+{
+  "description": "cloudnative-pg jsonnet library",
+  "groups": "postgresql.cnpg.io",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/cloudnative-pg/cloudnative-pg",
+    "crdPath": "config/crd/bases",
+    "versionLimit": 4
+  }
+}
